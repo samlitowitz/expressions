@@ -1,6 +1,5 @@
 # Expressions
 
-[![Go Report Card][goreportcardbadge]][goreportcard]
 [![GoDev](https://img.shields.io/static/v1?label=godev&message=reference&color=00add8)][godev]
 [![Pipes](https://github.com/samlitowitz/expressions/actions/workflows/pipes.yaml/badge.svg?branch=master)](https://github.com/samlitowitz/expressions/actions/workflows/pipes.yaml)
 
@@ -11,9 +10,6 @@ This package contains functionality to use the provided expressions with [PgSQL]
 and [SQLite][sqlitedoc].
 
 See the [documentation][godev] for more information.
-
-[goreportcardbadge]: https://goreportcard.com/badge/github.com/samlitowitz/expressions
-[goreportcard]: https://goreportcard.com/report/github.com/samlitowitz/expressions
 
 [godev]: https://pkg.go.dev/github.com/samlitowitz/expressions
 
